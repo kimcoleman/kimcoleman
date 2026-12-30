@@ -12,8 +12,12 @@ Most of the repos on my profile are forks I use to send pull requests (there are
 - **[PMPro Snippets Library](https://github.com/strangerstudios/pmpro-snippets-library)**: Copy-and-adapt code recipes for customizing PMPro.
 - **[Sitewide Sales](https://github.com/strangerstudios/sitewide-sales)**: Run a Black Friday or flash sale with banners, landing pages, and reporting in one plugin.
 
+## Outside the Code
+
+I live in Reading, Pennsylvania with Jason, our kids, three dogs, and a rotating cast of foster pets. I'm also starting a second business, [Start Small Farms](https://startsmallfarms.com), where we make beginner-friendly craft kits and handmade gifts. I get to be a beginner again.
+
 ## Find Me
 
-I write about running a business (and starting new ones) at [therealkimcoleman.com](https://therealkimcoleman.com). I'm also on [LinkedIn](https://www.linkedin.com/in/kimberly-ann-coleman/) and [Instagram](https://www.instagram.com/realkimcoleman/).
+I write about running a business (and starting new ones) at [therealkimcoleman.com](https://therealkimcoleman.com). I'm also on [LinkedIn](https://www.linkedin.com/in/kimberly-ann-coleman/) and [Instagram](https://www.instagram.com/realkimcoleman/). For PMPro tutorials and livestreams, head to [our YouTube channel](https://www.youtube.com/@StrangerStudios).
 
 Found a bug in one of our plugins? Please open an issue on that plugin's repo so the whole team sees it. If you need help with your site, [PMPro support](https://www.paidmembershipspro.com/support/) is the place to ask.
