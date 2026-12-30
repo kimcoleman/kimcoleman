@@ -1,15 +1,24 @@
-# I create [WordPress Plugins](https://www.strangerstudios.com/wordpress-plugins/) and [WordPress Themes](https://www.strangerstudios.com/wordpress-themes/) with my team at [Stranger Studios](https://www.strangerstudios.com).
+# Hi, I'm Kim Coleman
 
-## Paid Memberships Pro :busts_in_silhouette: :electric_plug:
-### The most complete member management and subscriptions plugin for WordPress
+I co-founded [Stranger Studios](https://www.strangerstudios.com) with my husband Jason in 2006, and we've been building [Paid Memberships Pro](https://www.paidmembershipspro.com) since 2011. I lead frontend development for the core plugin, our 75+ Add Ons, and the Memberlite theme. On any given day I'm also writing the launch email, answering a support question, or hosting the livestream.
 
-Paid Memberships Pro is designed for premium content sites, clubs/associations, subscription products, newsletters and more! The plugin adds a new revenue source to your site and is flexible enough to fit the needs of almost all online and offline businesses.
+Most of the repos on my profile are forks I use to send pull requests (there are a lot of them). Here's where the work actually lives.
 
-[Free Download](https://www.paidmembershipspro.com/documentation/download/) | [Documentation](https://www.paidmembershipspro.com/) | [Add Ons](https://www.paidmembershipspro.com/add-ons/) | [Support](https://www.paidmembershipspro.com/support)
+## What I Work On
 
-## Memberlite :computer: :art: 
-### An Easy to Customize Theme for Membership Sites
+- **[Paid Memberships Pro](https://github.com/strangerstudios/paid-memberships-pro)**: The membership plugin for WordPress. Free, open source, and yours to host anywhere.
+- **[Memberlite](https://github.com/strangerstudios/memberlite)**: Our theme for membership sites. A lot of my commits this year are in here.
+- **[PMPro Snippets Library](https://github.com/strangerstudios/pmpro-snippets-library)**: Copy-and-adapt code recipes for customizing PMPro.
+- **[PMPro Max Skills](https://github.com/strangerstudios/pmpro-max-skills)**: AI prompt skills for people who run membership sites.
+- **[Sitewide Sales](https://github.com/strangerstudios/sitewide-sales)**: Run a Black Friday or flash sale with banners, landing pages, and reporting in one plugin.
 
-Memberlite is the ideal theme for your membership site – packed with integration for top membership site plugins including Paid Memberships Pro. It’s fully customizable with your logo, colors, fonts, custom sidebars and more global layout settings. Extend the site appearance further with icons, masthead banners, post formats, and additional settings for your site’s pages. Memberlite is responsive, clean and minimal.
+## Things I Built for Myself
 
-[Free Download](https://memberlitetheme.com/download/) | [Documentation and Premium Support](https://memberlitetheme.com/)
+- **[Post Link Drop](https://github.com/kimcoleman/post-link-drop)**: A link-in-bio grid for WordPress that imports your Instagram posts and hosts the images on your own site.
+- **[Expert Tools](https://github.com/kimcoleman/expert-tools)**: How I write, design, and schedule content using Markdown, HTML, and a few scripts.
+
+## Find Me
+
+I write about running a business (and starting new ones) at [therealkimcoleman.com](https://therealkimcoleman.com). I'm also on [LinkedIn](https://www.linkedin.com/in/kimberly-ann-coleman/) and [Instagram](https://www.instagram.com/realkimcoleman/).
+
+Found a bug in one of our plugins? Please open an issue on that plugin's repo so the whole team sees it. If you need help with your site, [PMPro support](https://www.paidmembershipspro.com/support/) is the place to ask.
