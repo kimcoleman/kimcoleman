@@ -9,7 +9,6 @@ Most of the repos on my profile are forks I use to send pull requests (there are
 - **[Paid Memberships Pro](https://github.com/strangerstudios/paid-memberships-pro)**: The membership plugin for WordPress. Free, open source, and yours to host anywhere.
 - **[Memberlite](https://github.com/strangerstudios/memberlite)**: Our theme for membership sites. A lot of my commits this year are in here.
 - **[PMPro Snippets Library](https://github.com/strangerstudios/pmpro-snippets-library)**: Copy-and-adapt code recipes for customizing PMPro.
-- **[PMPro Max Skills](https://github.com/strangerstudios/pmpro-max-skills)**: AI prompt skills for people who run membership sites.
 - **[Sitewide Sales](https://github.com/strangerstudios/sitewide-sales)**: Run a Black Friday or flash sale with banners, landing pages, and reporting in one plugin.
 
 ## Things I Built for Myself
