@@ -12,11 +12,6 @@ Most of the repos on my profile are forks I use to send pull requests (there are
 - **[PMPro Snippets Library](https://github.com/strangerstudios/pmpro-snippets-library)**: Copy-and-adapt code recipes for customizing PMPro.
 - **[Sitewide Sales](https://github.com/strangerstudios/sitewide-sales)**: Run a Black Friday or flash sale with banners, landing pages, and reporting in one plugin.
 
-## Things I Built for Myself
-
-- **[Post Link Drop](https://github.com/kimcoleman/post-link-drop)**: A link-in-bio grid for WordPress that imports your Instagram posts and hosts the images on your own site.
-- **[Expert Tools](https://github.com/kimcoleman/expert-tools)**: How I write, design, and schedule content using Markdown, HTML, and a few scripts.
-
 ## Find Me
 
 I write about running a business (and starting new ones) at [therealkimcoleman.com](https://therealkimcoleman.com). I'm also on [LinkedIn](https://www.linkedin.com/in/kimberly-ann-coleman/) and [Instagram](https://www.instagram.com/realkimcoleman/).
